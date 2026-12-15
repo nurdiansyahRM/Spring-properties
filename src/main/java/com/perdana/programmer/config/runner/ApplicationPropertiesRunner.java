@@ -16,6 +16,6 @@ public class ApplicationPropertiesRunner implements ApplicationRunner {
     public void run(ApplicationArguments args) throws Exception {
         log.info(applicationProperties.getName());
         log.info(String.valueOf(applicationProperties.getVersion()));
-        log.info(String.valueOf(applicationProperties.isProdcutionMode()));
+        log.info(String.valueOf(applicationProperties.isProductionMode()));
     }
 }

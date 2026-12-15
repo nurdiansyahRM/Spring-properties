@@ -30,7 +30,7 @@ public class ConfigurationPropertiesTest {
     void testConfigurationProperties() {
         Assertions.assertEquals("Belajar Spring Boot", applicationProperties.getName());
         Assertions.assertEquals(1, applicationProperties.getVersion());
-        Assertions.assertEquals(false, applicationProperties.isProdcutionMode());
+        Assertions.assertEquals(false, applicationProperties.isProductionMode());
     }
     @Test
     void testDatabaseProperties(){

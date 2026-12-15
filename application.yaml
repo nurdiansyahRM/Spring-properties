@@ -1,0 +1,4 @@
+application:
+    name: Belajar Sparing Boot using Yaml
+    version: 3
+    production-mode: true

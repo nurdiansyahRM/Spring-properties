@@ -39,11 +39,11 @@ public class ApplicationValueTest {
         @Component
         @Getter
         public static class ApplicationProperties{
-            @Value("${spring.application.name}")
+            @Value("${application.name}")
             private String name;
-            @Value("${spring.application.version}")
+            @Value("${application.version}")
             private Integer version;
-            @Value("${spring.application.produciton-mode}")
+            @Value("${application.production-mode}")
             private boolean productionMode;
 
         }

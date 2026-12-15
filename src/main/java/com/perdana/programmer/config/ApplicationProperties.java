@@ -18,7 +18,7 @@ public class ApplicationProperties {
 
     private Integer version;
 
-    private boolean prodcutionMode;
+    private boolean productionMode;
 
     private DatabaseProperties database;
 
